@@ -1,6 +1,8 @@
 # About Me:
 Hello, I'm Pavan<br>I'm a MERN stack software engineer and CS undergrad (Class of '27).<br>
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f89cc5ed-3bd8-49a7-960c-859251cd7df4" />
+
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/venkata-pavan-kumar-utpala) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Uvpavankumar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/U_V_PavanKumar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:uvpavankumar2006@gmail.com)
