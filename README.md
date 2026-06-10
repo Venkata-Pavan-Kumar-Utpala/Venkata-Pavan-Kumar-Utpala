@@ -1,7 +1,7 @@
 # About Me:
 Hello, I'm Pavan<br>I'm a MERN stack software engineer and CS undergrad (Class of '27).<br>
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f89cc5ed-3bd8-49a7-960c-859251cd7df4" />
+<img width="1920" height="1080" alt="chill_mario_by_pixeljeff_ddjk36s" src="https://github.com/user-attachments/assets/f8393b24-ccd8-4671-a154-53b381066e05" />
 
 
 ## Socials:
