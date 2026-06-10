@@ -11,8 +11,3 @@ Hello, I'm Pavan<br>I'm a MERN stack software engineer and CS undergrad (Class o
 ![](https://github-readme-stats.shion.dev/api?username=Venkata-Pavan-Kumar-Utpala&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Venkata-Pavan-Kumar-Utpala&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Venkata-Pavan-Kumar-Utpala&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=Venkata-Pavan-Kumar-Utpala&icon=3&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
